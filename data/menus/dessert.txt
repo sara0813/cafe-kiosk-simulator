@@ -1,0 +1,8 @@
+1, Cheesecake,6800
+2, Strawberry Cheesecake,7000
+3, Earl Grey Cheesecake,7000
+4, Sweet Potato Cheesecake,7000
+5, Matcha Cheesecake,7000
+6, Black Cheesecake,6500
+7, Homemade Brownie,5000
+8, Brownie Ice Cream,7000

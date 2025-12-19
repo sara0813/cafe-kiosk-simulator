@@ -1,0 +1,8 @@
+1, Strawberry Smoothie,6800
+2, Mango Smoothie,6800
+3, Blueberry Smoothie,6800
+4, Strawberry Yogurt Smoothie,7300
+5, Mango Yogurt Smoothie,7300
+6, Blueberry Yogurt Smoothie,7300
+7, Java Chip Blended,6800
+8, Fresh Fruit Juice (Kiwi / Tomato),6500
